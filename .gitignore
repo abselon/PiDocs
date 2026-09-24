@@ -85,7 +85,6 @@ yarn-error.log
 .metro-health-check*
 
 # Environment variables
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -120,3 +119,4 @@ Thumbs.db
 .gitignore
 temp_interactive_push.bat
 branch_structure.json
+config.bat
